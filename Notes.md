@@ -1,3 +1,3 @@
 Notes about ijkplayer
 
-Custom for low-latency streaming playback.
+[[Custom for low-latency streaming playback]].
